@@ -1,0 +1,45 @@
+<script>
+    /*
+    const hora = 14;
+    if (hora < 12){
+        alert("Bom dia!")
+    }else if (hora < 18){
+        alert("Boa tarde!")
+    }else {
+        alert("Boa noite!")
+    }
+    */
+
+    const idade = 22;
+    const temCarteira = true;
+
+    if (idade>=18 && temCarteira){
+        alert("Pode dirigir.")
+    } else if(idede>=18 && !temCarteira){
+        alert("Tem idade suficiente, mas precisa tirar a CNH.")
+    } else {
+        alert("Não pode dirigir.")
+    }
+
+    const diaDaSemana = "sábado"
+    const ehFeriado = false
+    if (diaDaSemana=="sábado" || diaDaSemana == "domingo" || ehFeriado){
+        alert("Dia de descanso")
+    } else {
+        alert("Dia útil: bora trabalhar")
+    }
+
+    const usarioLogado = true;
+    const ehAdmin = false;
+    const temPermissaoEspecial = true;
+
+    // o usario tem acesso se estiver logado. E for admin ou tiver permissão especial
+
+    if(usarioLogado && (ehAdmin) || temPermissaoEspecial){
+        alert("Acesso consedido ao painel")
+    } else if(usarioLogado && ehAdmin){
+        alert("Acesso negado: permissões insuficiente")
+    } else{
+        alert("Acesso negado: faça login primeiro")
+    }
+</script>

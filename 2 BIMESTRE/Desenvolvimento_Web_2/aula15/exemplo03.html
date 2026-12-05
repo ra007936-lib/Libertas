@@ -1,0 +1,34 @@
+<Script>
+    const carros = []
+    carros.push({modelo:"Sandero", preco: 46500})
+    carros.push({modelo:"Palio", preco: 37800})
+    for (const carro of carros){
+        console.log(`${carro.modelo} - R$
+    ${carro.preco}`)
+    }
+
+    const carro = {
+        marca: "Toyota",
+        cor: "Preta",
+        ano: 2022
+    }
+    // ----------------
+    const pacientes = ["Ana", "Carlos", "Sofia"]
+    const [a,b,c] = pacientes
+
+    //---------
+    const idade = [12, 16, 15, 17, 20]
+    let maiores = false
+    for (const idade of idades) {
+        if (idade>=18){
+            console.log(idade)
+            maiores=true
+        }
+    }
+    if (!maiores){
+        console.log("Não há idades maiores de 18.")
+    }
+    //----------
+    const numeros = [10,13,20,8,15]
+    const dobros = numeros.map(num=> num)
+</Script>
